@@ -1,0 +1,12 @@
+{
+  "name": "qingfei-team",
+  "version": "1.0.0",
+  "private": true,
+  "description": "一个可以和同学一起在线查看戒烟天数的小队网页。",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
